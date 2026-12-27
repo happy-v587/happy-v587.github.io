@@ -307,4 +307,11 @@
 &lt;/div&gt;
 &lt;h2 id="新建私有仓库并初始化"&gt;新建私有仓库并初始化
 &lt;/h2&gt;
-&lt;p&gt;新建私有仓库 &lt;a href="https://github.com/xxx/xxx"&gt;https://github.com/xxx/xxx&lt;/a&gt;&lt;/p&gt;</description></item><item><title>关于 Happy</title><link>/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/about/</guid><description/></item><item><title>搜索</title><link>/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/search/</guid><description>&lt;p&gt;使用页面右上角的搜索按钮，或按 &lt;code&gt;/&lt;/code&gt; 打开全文搜索。&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;新建私有仓库 &lt;a href="https://github.com/xxx/xxx"&gt;https://github.com/xxx/xxx&lt;/a&gt;&lt;/p&gt;</description></item><item><title>关于 Happy</title><link>/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/about/</guid><description/></item><item><title>搜索</title><link>/search/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/search/</guid><description>&lt;p&gt;使用页面右上角的搜索按钮，或按 &lt;code&gt;/&lt;/code&gt; 打开全文搜索。&lt;/p&gt;</description></item><item><title>文档</title><link>/docs/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>/docs/</guid><description>&lt;h2 id="自著"&gt;自著
+&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="/hello-vector/"&gt;Hello Vector · 从零实现向量数据库&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="译著"&gt;译著
+&lt;/h2&gt;
+&lt;p&gt;暂无已发布的译著。&lt;/p&gt;</description></item></channel></rss>
